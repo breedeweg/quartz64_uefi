@@ -80,6 +80,7 @@
   gRk356xTokenSpaceGuid.PcdEmmcDxeBaseAddress
   gRk356xTokenSpaceGuid.PcdMshcDxeBaseAddress
   gRk356xTokenSpaceGuid.PcdFdStorageOffset
+  gRk356xTokenSpaceGuid.PcdVarStoreDevice
 
 [Pcd]
   gEfiMdeModulePkgTokenSpaceGuid.PcdFlashNvStorageFtwWorkingBase

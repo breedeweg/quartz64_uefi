@@ -42,6 +42,13 @@
   # Platform identification
   #
   gRk356xTokenSpaceGuid.PcdPlatformName|"Hardkernel ODROID-M1S"
+
+  #
+  # The variable store on the SD card (this firmware's), never on the eMMC: the
+  # boot ROM may start another OS's U-Boot from the eMMC, which then chain-loads
+  # this firmware from the SD card.
+  #
+  gRk356xTokenSpaceGuid.PcdVarStoreDevice|5
   gRk356xTokenSpaceGuid.PcdCpuName|"Rockchip RK3566 (Cortex-A55)"
   gRk356xTokenSpaceGuid.PcdPlatformVendorName|"Hardkernel"
   gRk356xTokenSpaceGuid.PcdFamilyName|"ODROID-M1S"

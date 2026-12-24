@@ -301,7 +301,11 @@ IsBootDevice (
   NON_DISCOVERABLE_DEVICE_PATH *DevicePath;
   CHAR16 *DevicePathText;
   
-  BootDevice = SocGetBootDevice ();
+  if (FixedPcdGet32 (PcdVarStoreDevice) != 0) {
+    BootDevice = (SOC_BOOT_DEVICE) FixedPcdGet32 (PcdVarStoreDevice);
+  } else {
+    BootDevice = SocGetBootDevice ();
+  }
   Device = (EFI_DEV_PATH *) DevicePathFromHandle (Handle);
   DevicePathText = ConvertDevicePathToText (&Device->DevPath, FALSE, FALSE);
 
