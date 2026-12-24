@@ -87,3 +87,7 @@
   # Pcds for UART
   gRk356xTokenSpaceGuid.PcdUart3Status|0|UINT8|0x00000090
   gRk356xTokenSpaceGuid.PcdUart4Status|0|UINT8|0x00000091
+  # TS-ADC hardware shutdown: the SoC resets itself (through the CRU) when the CPU or
+  # GPU sensor reads above this, in degrees C (a multiple of 5, 80-125), whatever runs.
+  # 0: no hardware shutdown.
+  gRk356xTokenSpaceGuid.PcdTsadcShutdownTemp|120|UINT32|0x000000A0
